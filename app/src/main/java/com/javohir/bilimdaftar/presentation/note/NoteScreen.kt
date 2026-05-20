@@ -1,5 +1,4 @@
 package com.javohir.bilimdaftar.presentation.note
-
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
