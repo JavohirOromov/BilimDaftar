@@ -52,3 +52,4 @@ private fun FirestoreNote.toDomain(): Note = Note(
     category = NoteCategory.fromStorage(category),
     timestamp = timestamp
 )
+
