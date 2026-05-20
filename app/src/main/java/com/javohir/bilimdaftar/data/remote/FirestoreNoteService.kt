@@ -44,7 +44,6 @@ class FirestoreNoteService @Inject constructor(
         notes.document(noteId).delete().await()
     }
 }
-
 private fun FirestoreNote.toDomain(): Note = Note(
     id = id,
     title = title,
