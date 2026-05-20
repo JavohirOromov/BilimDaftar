@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611980385193",
+    "project_id": "bilimdaftar",
+    "storage_bucket": "bilimdaftar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611980385193:android:9ce0d00156bedba60002b8",
+        "android_client_info": {
+          "package_name": "com.javohir.bilimdaftar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjbSfo9RZ8sEUaiVweOxq422zx3vKq1uc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
